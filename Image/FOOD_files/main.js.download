@@ -1,0 +1,6 @@
+const menu_btn = document.getElementById("menu-btn");
+const nav_links = document.getElementById("nav-links");
+
+menu_btn.addEventListener("click", () => {
+  nav_links.classList.toggle("open");
+});
