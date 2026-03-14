@@ -33,3 +33,6 @@ function autoSlide() {
 
 showSlide(currentIndex);
 setInterval(autoSlide, 5000);
+
+let year = new Date().getFullYear();
+document.getElementById("date").textContent = year;
